@@ -4,8 +4,8 @@
 
 ## Autor
 
-Imię i nazwisko: ........................................
-Klasa / grupa: ..........................................
+Imię i nazwisko: Mateusz Bejgroiwcz
+Klasa / grupa: 4TP poprawa
 
 ## Cel projektu
 
