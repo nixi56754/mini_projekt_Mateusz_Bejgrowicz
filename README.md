@@ -41,8 +41,10 @@ Mini projekt jest prostą stroną/notesem o nauce Gita. Zawiera pliki HTML, CSS,
 
 ## Historia pracy
 
-W repozytorium ma być co najmniej 10 commitów. W tym miejscu opisz krótko, co zostało wykonane na poszczególnych branchach.
+feature/opis-readme – uzupełniono dokumentację projektu, dodano cel projektu oraz informacje o autorze.
+feature/komendy-git – dodano pliki zawierające podstawowe komendy Git, informacje o GitHub i konfiguracji SSH oraz dane w formacie JSON.
+feature/interfejs-zadania – rozbudowano stronę internetową o listę commitów, dodatkowe style CSS oraz elementy testowe w checkliście.
 
 ## Link do repozytorium
 
-Wklej link do publicznego repozytorium GitHub: ........................................
+Wklej link do publicznego repozytorium GitHub:https://github.com/nixi56754/mini_projekt_Mateusz_Bejgrowicz.git
