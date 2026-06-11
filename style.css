@@ -54,3 +54,15 @@ footer {
   text-align: center;
   color: #5a6673;
 }
+.highlight {
+  border-left: 6px solid #1f4e79;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+ol {
+  line-height: 1.8;
+  color: #1d2733;
+}
