@@ -9,7 +9,9 @@ Klasa / grupa: ..........................................
 
 ## Cel projektu
 
-Napisz własnymi słowami, po co powstał projekt i czego uczysz się podczas pracy z Git oraz GitHub.
+## Cel projektu
+
+Projekt powstał w celu praktycznego opanowania systemu kontroli wersji Git oraz platformy GitHub. Podczas pracy uczę się poprawnego tworzenia branchy (gałęzi), zarządzania historią zmian poprzez commity, a także scalania (merge) kodu i publikacji lokalnego projektu w zdalnym repozytorium.
 
 ## Opis projektu
 
